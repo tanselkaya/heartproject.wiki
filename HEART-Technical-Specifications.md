@@ -11,11 +11,11 @@ HEART is a Cryptonote coin. It provides the following features:
 
 Here are the specifications: 
 
-Large Denomination: HEART
-Small Denomination: heartbit (8 decimals)
-Total Supply: 10M
-Average Block Duration / Difficulty Target: 60s
-Minimum Transaction Fee: 100000 
-Seed Nodes: seed1.heartproject.io, seed2.heartproject.io
-Ports: P2P Port 19453, RPC Port 19454
-Address Prefix: he 
+* Large Denomination: HEART
+* Small Denomination: heartbit (8 decimals)
+* Total Supply: 10M
+* Average Block Duration / Difficulty Target: 60s
+* Minimum Transaction Fee: 100000 
+* Seed Nodes: seed1.heartproject.io, seed2.heartproject.io
+* Ports: P2P Port 19453, RPC Port 19454
+* Address Prefix: he 
