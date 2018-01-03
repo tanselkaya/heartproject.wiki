@@ -18,6 +18,5 @@ Digital Ocean is one of the best cloud providers in terms of community support, 
 * That's all! Now you can can start implementing Heart according to the guideline [here](https://github.com/tanselkaya/heartproject/wiki/Compiling-HEART-on-Ubuntu:-The-miner,-the-node-and-the-wallet)
 * And follow the guide to start mining [here](https://github.com/tanselkaya/heartproject/wiki/First-Steps-to-Mining-on-Ubuntu-16.04)
 
-<BR>
-[DigitalOcean](www.digitalocean.com): Cloud computing designed for developers
+[Digital Ocean](https://www.digitalocean.com): Cloud computing designed for developers
 DigitalOcean is a simple and robust cloud computing platform, designed for developers
