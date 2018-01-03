@@ -17,6 +17,8 @@ Digital Ocean is one of the best cloud providers in terms of community support, 
 * Then give this user sudo by executing: usermod -aG sudo username
 * That's all! Now you can can start implementing Heart according to the guideline [here](https://github.com/tanselkaya/heartproject/wiki/Compiling-HEART-on-Ubuntu:-The-miner,-the-node-and-the-wallet)
 * And follow the guide to start mining [here](https://github.com/tanselkaya/heartproject/wiki/First-Steps-to-Mining-on-Ubuntu-16.04)
+
+<BR>
 DigitalOcean
 DigitalOcean: Cloud computing designed for developers
 DigitalOcean is a simple and robust cloud computing platform, designed for developers
