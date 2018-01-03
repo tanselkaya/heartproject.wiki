@@ -12,9 +12,9 @@ Digital Ocean is one of the best cloud providers in terms of community support, 
 * It will take a minute or more to have your server up and running and you will see your server available in your droplets list
 * When it's alive, copy yourSERVERIP#, open a terminal, and write ssh root@yourSERVERIP# (this is your XXX.XXX.XXX ip number just to make you sure)
 * When you connect; first thing first change your root password. To do this, go to your Digital Ocean droplets list, select your server (click on it), select access from the left menu, click 'reset root password'. It will send you a new password, which you will be able to reset it from terminal window by writing "passwd ubuntuuser"
-* It's recommended to add a new sudo user (don't do use your root for everything - Sudo user: Super user with privileges)
-* To do that execute: adduser username (username here is whatever you want), fill the password, done.
-* Then give this user sudo by executing: usermod -aG sudo username
+* It's recommended to add a new sudo user (don't use your root for everything - Sudo user: Super user with privileges)
+* To do that, execute: adduser username (username here is whatever you want), fill the password, done.
+* Give this user sudo by executing: usermod -aG sudo username
 * That's all! Now you can can start implementing Heart according to the guideline [here](https://github.com/tanselkaya/heartproject/wiki/Compiling-HEART-on-Ubuntu:-The-miner,-the-node-and-the-wallet)
 * And follow this guide to start mining [here](https://github.com/tanselkaya/heartproject/wiki/First-Steps-to-Mining-on-Ubuntu-16.04)
 
