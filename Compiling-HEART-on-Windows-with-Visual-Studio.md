@@ -44,7 +44,7 @@ This guide might include redundant steps. Compiling the source code on Windows i
 7. Open the resulting project files in the build/release folder. Double click the CryptoNote.sln file. This will run Visual Studio and open up all the project files.
 
 * Build the ALL BUILD solution
-* If you run into linking problems, open the Properties of each problematic build and add the library path to the linker folders. The builder will tell you which library file is missing and you can search for it with Windows. 
+* If you run into linking problems, open the Properties of each problematic build and add the library path to the linker folders. The builder will tell you which library file is missing and you can search for it with Windows. If you can't bbuild the missing library files, you can download them from the boost.org website as binaries. 
 * The built binaries can be found in the build\release\src\Debug folder
 
 
