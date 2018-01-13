@@ -22,7 +22,7 @@ This guide might include redundant steps. Compiling the source code on Windows i
 
 * Download boost libraries from http://www.boost.org , I have downloaded boost_1_66_0.zip
 * Unzip boost to C:\local\boost_1_66_0
-* Execute bootstrap.bat from a command prompt
+* Visit the folder and execute bootstrap.bat from a command prompt
 * Execute b2 from a command prompt
 * Building all of the libraries will take some time
 * The resulting necessary libraries will be placed in stage/lib
