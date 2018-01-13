@@ -22,6 +22,11 @@ This guide might include redundant steps. Compiling the source code on Windows i
 * Modify boostcpp.jam file and set build-type to complete at line 52
 * Execute b2 from a command prompt
 * Building all of the libraries will take some time and the resulting libraries will be placed in stage/lib
+* In boost libraries, the letters mean the following 
+* mt multithreading enabled
+* s runtime-link static
+* g runtime-debugging on
+* d variant debug 
 
 5. Set library pats and include directories. Make a .bat file using a text editor. Run this bat file in Admin mode.
 
