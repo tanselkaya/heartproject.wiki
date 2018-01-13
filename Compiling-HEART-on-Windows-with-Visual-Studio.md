@@ -6,7 +6,7 @@ This guide might include redundant steps. Compiling the source code on Windows i
 * Update using pacman -Syuu
 * Exit the MSYS shell using Alt+F4, update again with pacman -Syuu
 * Install git and make with
-* pacman -S git make cmake
+* pacman -S git mingw-w64-x86_64-toolchain make mingw-w64-x86_64-cmake
 2. Use git to clone the git repository:
 * git clone https://github.com/tanselkaya/heartproject
 
