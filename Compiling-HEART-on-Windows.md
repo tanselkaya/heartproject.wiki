@@ -13,6 +13,9 @@ This guide might include redundant steps. Compiling the source code on Windows i
 * pacman -S mingw-w64-x86_64-qt5
 * If you want to use git to clone the git repository:
 * git clone https://github.com/tanselkaya/heartproject
+* Get make
+* pacman -S make
+* pacman -S cmake
 
 3. Download Visual Studio 2017 Community Edition from Microsoft. I made a full installation. This might be unnecessary.
  
