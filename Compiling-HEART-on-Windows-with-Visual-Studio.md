@@ -1,19 +1,14 @@
 This guide might include redundant steps. Compiling the source code on Windows is not a straightforward process and might depend on your system configuration. This is what has worked for me. Please feel free to contribute to this page and add/remove steps & clarifications.
 
-1. Download the source code from this repository. You can either install Git and make a clone, or download the source code as a .zip file. The first one is explained below.
-
-2. Install Msys2 and update packages to the latest versions. 
+1. Install Msys2 and update packages to the latest versions. 
 * Download from http://www.msys2.org/
 * Install Msys2 and run MSYS2 64 bit. It is recommended that you use a 64 bit Windows.
 * Update using pacman -Syuu
 * Exit the MSYS shell using Alt+F4, update again with pacman -Syuu
-* If you would like to use git, install git with
-* pacman -S git
-* If you want to use git to clone the git repository:
+* Install git and make with
+* pacman -S git make cmake
+2. Use git to clone the git repository:
 * git clone https://github.com/tanselkaya/heartproject
-* Get make
-* pacman -S make
-* pacman -S cmake
 
 3. Download Visual Studio 2017 Community Edition from Microsoft. I made a full installation. This might be unnecessary.
  
