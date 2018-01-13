@@ -1,6 +1,6 @@
 This guide might include redundant steps. Compiling the source code on Windows is not a straightforward process and might depend on your system configuration. This is what has worked for me. Please feel free to contribute to this page and add/remove steps & clarifications.
 
-1. Download the source code from this repository. You can either install Git and make a clone, or download the source code as a .zip file.
+1. Download the source code from this repository. You can either install Git and make a clone, or download the source code as a .zip file. The first one is explained below.
 
 2. Install msys2 and update packages to the latest versions. 
 * Download from http://www.msys2.org/
