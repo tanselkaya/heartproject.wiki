@@ -19,6 +19,7 @@ This guide might include redundant steps. Compiling the source code on Windows i
 * Download boost libraries from http://www.boost.org , I have downloaded boost_1_66_0.zip
 * Unzip boost to C:\local\boost_1_66_0
 * Visit the folder and execute bootstrap.bat from a command prompt
+* Modify boostcpp.jam file and set build-type to complete at line 52
 * Execute b2 from a command prompt
 * Building all of the libraries will take some time and the resulting libraries will be placed in stage/lib
 
