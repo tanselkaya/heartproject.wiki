@@ -28,16 +28,16 @@ This guide might include redundant steps. Compiling the source code on Windows i
 
 5. Set library pats and include directories. Make a .bat file using a text editor. Run this bat file in Admin mode.
 
-SETX BOOST_ROOT "C:\local\boost_1_66_0\" /M
-SETX BOOST_LIBRARYDIR "C:\local\boost_1_66_0\" /M
-SETX BOOST_LIB_PATH "C:\local\boost_1_66_0\stage\lib" /M
-SETX BOOST_INCLUDE_PATH "C:\local\boost_1_66_0\" /M
-SETX PATH "%PATH%;C:\Program Files (x86)\MSBuild\14.0\bin\amd64" /M
+* SETX BOOST_ROOT "C:\local\boost_1_66_0\" /M
+* SETX BOOST_LIBRARYDIR "C:\local\boost_1_66_0\" /M
+* SETX BOOST_LIB_PATH "C:\local\boost_1_66_0\stage\lib" /M
+* SETX BOOST_INCLUDE_PATH "C:\local\boost_1_66_0\" /M
+* SETX PATH "%PATH%;C:\Program Files (x86)\MSBuild\14.0\bin\amd64" /M
 
 6. Run MSYS2 64bit MinGW and visit the repository folder that you have either downloaded or cloned using git. In my case it is in the home folder of my user PC. Run make to prepare the build files.
 
-cd C:\msys64\home\PC\heartproject
-make 
+* cd C:\msys64\home\PC\heartproject
+* make 
 
 7. Open the resulting project files in the build/release folder. Double click the CryptoNote.sln file. This will run Visual Studio and open up all the project files.
 
