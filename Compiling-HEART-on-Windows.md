@@ -3,7 +3,7 @@ This guide might include redundant steps. Compiling the source code on Windows i
 1. Download the source code from this repository. You can either install Git and make a clone, or download the source code as a .zip file.
 
 2. Install msys2 and update packages to the latest versions. 
-
+* Download from http://www.msys2.org/
 * If you would like to use git, install git with
 * pacman -S git
 * If you need to build other x86 applications, install:
