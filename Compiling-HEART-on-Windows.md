@@ -2,15 +2,13 @@ This guide might include redundant steps. Compiling the source code on Windows i
 
 1. Download the source code from this repository. You can either install Git and make a clone, or download the source code as a .zip file. The first one is explained below.
 
-2. Install msys2 and update packages to the latest versions. 
+2. Install Msys2 and update packages to the latest versions. 
 * Download from http://www.msys2.org/
 * Install Msys2 and run MSYS2 64 bit. It is recommended that you use a 64 bit Windows.
+* Update using pacman -Syuu
+* Exit the MSYS shell using Alt+F4, update again with pacman -Syuu
 * If you would like to use git, install git with
 * pacman -S git
-* If you need to build other x86 applications, install:
-* pacman -S mingw-w64-i686-qt5
-* If you need to build other x64 applications, install:
-* pacman -S mingw-w64-x86_64-qt5
 * If you want to use git to clone the git repository:
 * git clone https://github.com/tanselkaya/heartproject
 * Get make
