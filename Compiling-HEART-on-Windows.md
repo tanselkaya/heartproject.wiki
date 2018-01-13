@@ -8,7 +8,7 @@ This guide might include redundant steps. Compiling the source code on Windows i
 * pacman -S git
 * If you need to build other x86 applications, install:
 * pacman -S mingw-w64-i686-qt5
-* If you need to build other x64 application, install:
+* If you need to build other x64 applications, install:
 * pacman -S mingw-w64-x86_64-qt5
 * If you want to use git to clone the git repository:
 * git clone https://github.com/tanselkaya/heartproject
