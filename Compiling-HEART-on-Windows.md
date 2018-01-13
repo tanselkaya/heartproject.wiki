@@ -4,6 +4,7 @@ This guide might include redundant steps. Compiling the source code on Windows i
 
 2. Install msys2 and update packages to the latest versions. 
 * Download from http://www.msys2.org/
+* Install Msys2 and run MSYS2 64 bit. It is recommended that you use a 64 bit Windows.
 * If you would like to use git, install git with
 * pacman -S git
 * If you need to build other x86 applications, install:
@@ -17,9 +18,9 @@ This guide might include redundant steps. Compiling the source code on Windows i
  
 * https://www.visualstudio.com/tr/downloads
 
-4. Download and build Boost libraries. It is best that you build the library on your own computer. Most of the compilation problems in this Wiki occur because of unmatching library versions. You might have Visual Studio 2017, the libraries might be for Visual Studio 2013. Similarly you might be on a 64 bit machine, the libraries for 32 bit machines etc. 
+4. Download and build Boost libraries. It is best that you build the library on your own computer. Most of the compilation problems I have experienced occured because of unmatching library versions. You might have Visual Studio 2017, the libraries might be for Visual Studio 2013. Similarly you might be on a 64 bit machine and the libraries you are trying to use are for 32 bit machines etc. 
 
-* Download boost libraries from http://www.boost.org , I have downloaded Boost 1.66
+* Download boost libraries from http://www.boost.org , I have downloaded boost_1_66_0.zip
 * Unzip boost to C:\local\boost_1_66_0
 * Execute bootstrap.bat from a command prompt
 * Execute b2 from a command prompt
