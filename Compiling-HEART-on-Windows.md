@@ -24,8 +24,7 @@ This guide might include redundant steps. Compiling the source code on Windows i
 * Unzip boost to C:\local\boost_1_66_0
 * Visit the folder and execute bootstrap.bat from a command prompt
 * Execute b2 from a command prompt
-* Building all of the libraries will take some time
-* The resulting necessary libraries will be placed in stage/lib
+* Building all of the libraries will take some time and the resulting libraries will be placed in stage/lib
 
 5. Set library pats and include directories. Make a .bat file using a text editor. Run this bat file in Admin mode.
 
