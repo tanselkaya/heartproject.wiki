@@ -11,7 +11,7 @@ Cryptonote Universal Pool is a great open source project that you can use for th
 3. Run the HEART daemon on some designated port on the server and make the wallet connect to it. Here pool-wallet.bin refers to a wallet that has been created for the pool. It will be used to store the rewards the pool earns and it will make the payments to it's contributors.
 
 * heartd --rpc-bind-ip 127.0.0.1 --rpc-bind-port 9998
-* simplewallet --wallet-file pool-wallet.bin --daemon-address 127.0.0.1:9998
+* walletd -w pool.bin.wallet -p Luna78 —daemon-address=127.0.0.1 —daemon-port=9998 —bind-address 127.0.0.1 —bind-port 9999
 
 4. Get the dependencies for the pool. The pool requires node.js and its packet manager np
 
