@@ -4,7 +4,7 @@ As the number of miners increase, the total network hashrate grows and the diffi
 
 Creating your own HEART pool is easy. Whether you want to do it as a group of friends or for a particular cause, you can always setup a pool and bring different devices with different powers together. 
 
-Cryptonote Universal Pool is a great open source project that you can use for this puprpose. Here we are detailing the process for Ubuntu 16.04. There are three components. The daemon and wallet provide the infrastructure, there is a pool software that runs on node.js and finally there are web pages that are browsed.
+Cryptonote Universal Pool is a great open source project that you can use for this purpose. Here we are detailing the process for Ubuntu 16.04. There are three components. The daemon and wallet provide the infrastructure, there is a pool software that runs on node.js and finally there are web pages that are browsed.
 
 1. First you have to arrange a server for the pool. You can use your own machine or rent a server from a hosting provider. We have provided howto's for two service providers. You can refer to them in this Wiki.
 2. Compile the source code for the HEART daemon and the wallet. Again you can find a detailed guide in the Wiki.
@@ -15,13 +15,23 @@ simplewallet --wallet-file pool-wallet.bin --daemon-address 127.0.0.1:9998
 
 4. Get the dependencies for the pool. The pool requires node.js and its packet manager np
 
-apt-get install git redis-server libboost1.55-all-dev nodejs-dev nodejs-legacy npm cmake libssl-dev
+apt-get install git redis-server libboost-all-dev nodejs-dev nodejs-legacy npm cmake libssl-dev
 service redis-server start
 git clone https://github.com/moneromooo/cryptonote-universal-pool heartpool
 cd heartpool
 npm rebuild
 
 The most problematic part may be getting node.js to properly on your server. 
+
+You can install nvm to make your life easier.
+
+apt-get install curl
+curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.33.8/install.sh | bash
+command -v nvm (restart your console)
+nvm install 0.10.25
+nvm use 0.10.25
+npm install bignum
+node init.js
 
 5. Once you have node.js succesfully installed on your server. It is time to configure the pool. Edit the config.json file inside your heartpool folder.
 
