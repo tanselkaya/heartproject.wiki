@@ -150,7 +150,7 @@ You have to indicate the pool wallet address, the api port and the daemon port a
 
     "wallet": {
         "host": "127.0.0.1",
-        "port": 19454
+        "port": 9999
     },
 
     "redis": {
