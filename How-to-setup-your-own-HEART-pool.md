@@ -28,8 +28,8 @@ You can install nvm to make your life easier.
 * apt-get install curl
 * curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.33.8/install.sh | bash
 * command -v nvm (restart your console)
-* nvm install 0.10.25
-* nvm use 0.10.25
+* nvm install 0.10.48
+* nvm use 0.10.48
 * npm install bignum
 * node init.js
 * Later if you get "Block Unlocker Died" errors, change the package.json file. Make aysnc 1.5.2, redis 0.12.1. Remove the folder node_modules and call again npm update
