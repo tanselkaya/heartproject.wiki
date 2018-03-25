@@ -32,7 +32,7 @@ You can install nvm to make your life easier.
 * nvm use 0.10.48
 * npm install bignum
 * node init.js
-* Later if you get "Block Unlocker Died" errors, change the package.json file. Make aysnc 1.5.2, redis 0.12.1. Remove the folder node_modules and call again npm update
+* Later if you get "Block Unlocker Died" errors, change the package.json file. Make async 1.5.2, redis 0.12.1. Remove the folder node_modules and call again npm update
 
 5. Once you have node.js succesfully installed on your server. It is time to configure the pool. Edit the config.json file inside your heartpool folder.
 
