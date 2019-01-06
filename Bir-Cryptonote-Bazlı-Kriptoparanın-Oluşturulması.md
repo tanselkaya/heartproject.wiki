@@ -12,16 +12,16 @@ EditPlus SFTP Özellikli Editör https://www.editplus.com/
 4. Edit Plus programına sunucumuzun IP adresini ve kullanıcı/şifresini "FTP Settings" den ekliyoruz. Bağlantı tipini SFTP olarak seçiyoruz. Artık sunucudaki dosyaları yereldeymiş gibi düzenleyebiliriz.
 5. https://cryptonotestarter.org/ sitesinden, bunun ardından yapacağımız adımları İngilizce olarak bulabilirsiniz.
 6. Öncelikle src klasörü içinde CryptoNoteConfig.h dosyasını düzenleyeceğiz. Burada üreteceğimiz kripto paranın bir çok parametresi yer alıyor. 
-	CRYPTONOTE_NAME: Kripto para birimimize vereceğimiz isim.
-	MONEY_SUPPLY: Toplam para hacmi. En küçük birimi ile birlikte yazacaksınız. Örneğin, beş bin adet virgülden sonra üç hanesi olan para birimi için 5000000 yazacaksınız.
-	EMISSION_SPEED_FACTOR: Paranın ne hızda ortaya çıkacağını bu parametre ile belirleyebilirsiniz. Cryptonotestarter sitesinde bu sayının farklı değerlerinin ne sonuç verdiğini grafiksel olarak görebilirsiniz.
-	DIFFICULTY_TARGET: Hedeflenen ortalama blok süresi. 60 saniye altında verirseniz Cryptonote olmaz, varsayılan değer iki dakika yani 120 saniyedir.
-	P2P_DEFAULT_PORT: Dağıtık bir biçimde çalışacak olan yazılımların (daemon) birbirleri ile iletişim kuracağı portlar. Bu portların başka uygulamalar ile çakışmadığından emin olun. 
-	RPC_DEFAULT_PORT: Cüzdan uygulamasının daemon ile iletişim kuracağı port.
-	SEED_NODES: Kullanacağınız sunucuların adresleri.
-	MINIMUM_FEE: Sistemde gönderim için alınacak en düşük ücret. Bunun yüksek olması bir çok küçük işlemle sistemin tıkanmasını engeller.
-	CRYPTONOTE_PUBLIC_ADDRESS_BASE58_PREFIX: Adreslerinizin başında yer alacak karakterler. Bunu da Cryptonotestarter sitesinde deneyebilirsiniz. Base58 sisteminde l,i gibi karışacak harfler kullanılmaz.
-	GENESIS_COINBASE_TX_HEX: İlk bloğun içinde yer alacak değerler. Bunu ilk etapta doldurmanız gerekmiyor. Bunu ilerleyen adımlarda göreceğiz.
+	*CRYPTONOTE_NAME: Kripto para birimimize vereceğimiz isim.
+	*MONEY_SUPPLY: Toplam para hacmi. En küçük birimi ile birlikte yazacaksınız. Örneğin, beş bin adet virgülden sonra üç hanesi olan para birimi için 5000000 yazacaksınız.
+	*EMISSION_SPEED_FACTOR: Paranın ne hızda ortaya çıkacağını bu parametre ile belirleyebilirsiniz. Cryptonotestarter sitesinde bu sayının farklı değerlerinin ne sonuç verdiğini grafiksel olarak görebilirsiniz.
+	*DIFFICULTY_TARGET: Hedeflenen ortalama blok süresi. 60 saniye altında verirseniz Cryptonote olmaz, varsayılan değer iki dakika yani 120 saniyedir.
+	*P2P_DEFAULT_PORT: Dağıtık bir biçimde çalışacak olan yazılımların (daemon) birbirleri ile iletişim kuracağı portlar. Bu portların başka uygulamalar ile çakışmadığından emin olun. 
+	*RPC_DEFAULT_PORT: Cüzdan uygulamasının daemon ile iletişim kuracağı port.
+	*SEED_NODES: Kullanacağınız sunucuların adresleri.
+	*MINIMUM_FEE: Sistemde gönderim için alınacak en düşük ücret. Bunun yüksek olması bir çok küçük işlemle sistemin tıkanmasını engeller.
+	*CRYPTONOTE_PUBLIC_ADDRESS_BASE58_PREFIX: Adreslerinizin başında yer alacak karakterler. Bunu da Cryptonotestarter sitesinde deneyebilirsiniz. Base58 sisteminde l,i gibi karışacak harfler kullanılmaz.
+	*GENESIS_COINBASE_TX_HEX: İlk bloğun içinde yer alacak değerler. Bunu ilk etapta doldurmanız gerekmiyor. Bunu ilerleyen adımlarda göreceğiz.
 7. İkinci olark src/P2p/P2pNetworks.h dosyasını düzelteceğiz. CRYPTONOTE_NETWORK değeri aynı portları kullanan iki Cryptonote para birimi karşılaştığında birbirlerini tanımalarını sağlayan değer. Bunu bizim para birimimiz için farklı yapmalıyız. Kabaca bir kaç değeri değiştirmeniz yeterli olacaktır.
 8. Son olarak src/CMakeList.txt dosyasını düzenleyeceğiz. Burada TARGET daemon PROPERTY OUTPUT_NAME alanına kendi para birimimizin daemon ismini yazacağız. Bunun için para adının sonuna d harfini ekleyebilirsiniz.
 9. Var olan bir problem sebebiyle 64. satırı da düzenlemek gerekiyor. Bu düzemleme olmadan derlemede sorun yaşayabilirsiniz. Derleme sırasını düzeltmemiz lazım. Bu satırı da Common kelimesi Serialization ve System arasına gelecek şekilde düzeltiyoruz. Satırın olması gereken hali bu: "target_link_libraries(ConnectivityTool CryptoNoteCore Logging Crypto P2P Rpc Http Serialization Common System ${Boost_LIBRARIES})" 
